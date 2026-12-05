@@ -75,7 +75,7 @@ Several logical and structural bugs were resolved during development to ensure p
 
 ##  Evaluation & Diagnostics
 - **Logistic Regression** — Stable learning behavior, producing a reliable and highly generalizable accuracy baseline on unseen data.
-- **Decision Tree Classifier** — Achieved a perfect training fit but showed classic **overfitting** under unconstrained tree depth. Variance is visualized in an integrated Seaborn confusion matrix with percentage distributions.
+- **Decision Tree Classifier** — Achieved a perfect training fit but showed classic **overfitting** under unconstrained tree depth. Variance is visualized in an integrated Seaborn confusion matrix with percentage distributions....
 
 ---
 
