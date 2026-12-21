@@ -7,7 +7,7 @@ An end-to-end NLP and machine learning pipeline built in Google Colab to classif
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange.svg)](https://scikit-learn.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](#-license)
 
-A Python-based NLP and machine learning pipeline that classifies news articles as **Real** or **Fake**. Built end-to-end inside a Google Colab notebook, from raw text to evaluated model.
+A Python-based NLP and machine learning pipeline that classifies news articles as **Real** or **Fake**. Built end-to-end inside a Google Colab notebook, from raw text to evaluated model. Project idea was mainly from geeksforgeeks but also scraped to give more depth.
 
 ---
 
