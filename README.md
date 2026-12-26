@@ -33,7 +33,7 @@ The goal of this project is a robust binary text classification engine. Using te
 - Comparative modeling across multiple estimators (**Logistic Regression** and **Decision Tree Classifier**)
 - Visualization suite for vocabulary distribution (WordClouds, bar charts) and model evaluation (Seaborn confusion matrices)
 
----
+--
 
 ##  Tech Stack
 | Category | Tools |
