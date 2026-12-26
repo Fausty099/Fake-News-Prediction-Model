@@ -25,7 +25,7 @@ A Python-based NLP and machine learning pipeline that classifies news articles a
 ---
 
 ##  Project Overview
-The goal of this project is a robust binary text classification engine. Using text normalization and classical ML algorithms, the pipeline learns the language patterns inherent to deceptive news reporting to systematically flag misinformation.
+The goal of this project is a robust binary text classification engine. Using text normalization and classical ML algorithms, the pipeline learns the language patterns inherent to deceptive news reporting to systematically flag misinformation..
 
 ### Core Features
 - Full data ingestion, automated row shuffling, and clean index restructuring
